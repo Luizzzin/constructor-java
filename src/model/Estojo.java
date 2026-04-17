@@ -4,11 +4,13 @@ public class Estojo {
     private String formato;
     private String material;
     private double capacidade;
+    private Fabricante fabricante;
 
-    public Estojo(String formato, String material) {
+    public Estojo(String formato, String material, Fabricante fabricante) {
         this.setFormato(formato);
         this.setMaterial(material);
         this.setCapacidade(100.00);
+        this.setFabricante(fabricante);
     }
 
     public String getFormato() {
@@ -33,5 +35,13 @@ public class Estojo {
 
     private void setCapacidade(double capacidade) {
         this.capacidade = capacidade;
+    }
+
+    public Fabricante getFabricante() {
+        return fabricante;
+    }
+
+    private void setFabricante(Fabricante fabricante) {
+        this.fabricante = fabricante;
     }
 }
